@@ -9,10 +9,15 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        maven {
-            url = uri("https://sadami3066.github.io/deepdeep-maven")
+        mavenLocal {
             content {
-                includeGroup("io.github.sadami3066.deepdeep")
+                includeGroup("io.github.sadami3066.sora")
+            }
+        }
+        maven {
+            url = uri("https://sadami3066.github.io/Sora-Maven")
+            content {
+                includeGroup("io.github.sadami3066.sora")
             }
         }
         google()
@@ -20,4 +25,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "materials"
+rootProject.name = "sysu-materials-sora"

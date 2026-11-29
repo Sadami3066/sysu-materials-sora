@@ -18,7 +18,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
 }
 
-val pluginApiVersion = "0.8.1"
+val pluginApiVersion = "2.0.2"
 
 android {
     namespace = "ink.sysu.materials"
@@ -55,7 +55,7 @@ kotlin {
 }
 
 dependencies {
-    compileOnly("io.github.sadami3066.deepdeep:plugin-api:$pluginApiVersion")
+    compileOnly("io.github.sadami3066.sora:plugin-api:$pluginApiVersion")
     compileOnly("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
     compileOnly(platform("androidx.compose:compose-bom:2026.03.00"))

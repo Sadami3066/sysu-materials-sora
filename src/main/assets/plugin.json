@@ -1,8 +1,8 @@
 {
   "id": "ink.sysu.materials",
   "version": "1.0.2",
-  "apiLevel": 5,
-  "minHostVersion": "1.0.1",
+  "apiLevel": 7,
+  "minHostVersion": "2.0.0",
   "capabilities": [
     "network",
     "ui"
@@ -25,7 +25,7 @@
   },
   "icon": "asset:icon.png",
   "ui": {
-    "apiLevel": 1,
+    "apiLevel": 2,
     "kotlin": "2.4",
     "compose": "1.10.5"
   },
